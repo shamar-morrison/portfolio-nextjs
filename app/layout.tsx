@@ -18,9 +18,9 @@ const inter = localFont({
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://shamar.online"),
-  title: "Shamar • Web & Mobile Engineer",
+  title: "Shamar Morrison • Web & Mobile Engineer in Kingston, Jamaica",
   description:
-    "Portfolio website for Shamar, A Full-Stack Web & Mobile Engineer specializing in modern, responsive applications. View projects and get in touch for collaboration.",
+    "Portfolio website for Shamar Morrison, a Full-Stack Web & Mobile Engineer in Kingston, Jamaica, specializing in modern, responsive applications. View projects and get in touch for collaboration.",
   keywords: [
     "Full-Stack Developer",
     "Web Developer",
@@ -40,9 +40,9 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "https://shamar.online",
     siteName: "Shamar Portfolio",
-    title: "Shamar • Web & Mobile Engineer",
+    title: "Shamar Morrison • Web & Mobile Engineer in Kingston, Jamaica",
     description:
-      "Portfolio website for Shamar, a Full-Stack Web & Mobile Engineer specializing in modern, responsive applications. View projects and get in touch for collaboration.",
+      "Portfolio website for Shamar Morrison, a Full-Stack Web & Mobile Engineer in Kingston, Jamaica, specializing in modern, responsive applications. View projects and get in touch for collaboration.",
     images: [
       {
         url: "/og-image.png",
@@ -54,9 +54,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Shamar • Web & Mobile Engineer",
+    title: "Shamar Morrison • Web & Mobile Engineer in Kingston, Jamaica",
     description:
-      "Portfolio website for Shamar, A Web & Mobile Engineer specializing in modern, responsive applications.",
+      "Portfolio website for Shamar Morrison, a Web & Mobile Engineer in Kingston, Jamaica, specializing in modern, responsive applications.",
     images: ["/og-image.png"],
     creator: "@theavgcoder",
     site: "@theavgcoder",
@@ -99,10 +99,15 @@ export default function RootLayout({
             __html: JSON.stringify({
               "@context": "https://schema.org",
               "@type": "Person",
-              name: "Shamar",
+              name: "Shamar Morrison",
               jobTitle: "Full-Stack Web & Mobile Engineer",
               description:
-                "Full-Stack Engineer specializing in modern, responsive applications",
+                "Full-Stack Engineer in Kingston, Jamaica, specializing in modern, responsive applications",
+              address: {
+                "@type": "PostalAddress",
+                addressLocality: "Kingston",
+                addressCountry: "JM",
+              },
               url: "https://shamar.online",
               sameAs: [
                 "https://github.com/shamar-morrison",
