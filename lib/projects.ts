@@ -75,8 +75,7 @@ export const projects: ProjectProps[] = [
       "In-App Purchases",
     ],
     repoUrl: "https://github.com/shamar-morrison/show-seek",
-    liveUrl:
-      "https://play.google.com/store/apps/details?id=app.horizon.showseek",
+    liveUrl: "https://show-seek.app/",
     imageUrl: "/showseek-mobile.png",
     categories: ["Mobile Apps"],
   },
