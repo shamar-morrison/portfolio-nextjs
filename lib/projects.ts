@@ -90,7 +90,7 @@ export const projects: ProjectProps[] = [
       "In-App Purchases",
     ],
     repoUrl: "https://github.com/shamar-morrison/recurr",
-    liveUrl: "https://play.google.com/store/apps/details?id=com.horizon.recurr",
+    liveUrl: "https://recurr.shamar.online",
     imageUrl: "/recurr-ss.png",
     categories: ["Mobile Apps"],
   },
