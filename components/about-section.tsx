@@ -31,7 +31,7 @@ const AboutSection = () => {
               Alongside client and full-time work, I design and build my own
               products, including{" "}
               <a
-                href="https://play.google.com/store/apps/details?id=app.horizon.showseek"
+                href="https://show-seek.app/"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="font-medium text-slate-200 transition-colors duration-150 hover:text-slate-300 focus-visible:outline-none focus-visible:text-slate-300"
