@@ -3,31 +3,25 @@
 import { projects } from "@/lib/projects"
 import ProjectCard from "./project-card"
 import { Tabs, TabsList, TabsTrigger, TabsContent } from "@/components/ui/tabs"
-import { motion, useReducedMotion } from "framer-motion"
+import { BlurIn } from "./blur-in"
 import { ArrowUpRight } from "lucide-react"
 
 const categories = ["Full Stack", "Backend APIs", "Mobile Apps"] as const
 export type Category = (typeof categories)[number]
 
 const ProjectsSection = () => {
-  const reduceMotion = useReducedMotion()
-
   return (
-    <motion.section
+    <section
       id="projects"
-      initial={reduceMotion ? false : { opacity: 0, y: 24 }}
-      whileInView={reduceMotion ? undefined : { opacity: 1, y: 0 }}
-      viewport={{ once: true, amount: 0.12 }}
-      transition={{ duration: 0.45, ease: "easeOut" }}
       className="relative z-10 scroll-mt-20 lg:scroll-mt-24"
     >
       <div className="mx-auto">
         <div className="max-w-6xl mx-auto">
-          <h2 className="mb-4 text-sm font-bold uppercase tracking-widest text-slate-200 lg:hidden">
+          <BlurIn as="h2" className="mb-4 text-sm font-bold uppercase tracking-widest text-slate-200 lg:hidden">
             Projects
-          </h2>
+          </BlurIn>
           <Tabs defaultValue={categories[0]} className="mb-12">
-            <div className="mb-8 flex justify-center">
+            <BlurIn className="mb-8 flex justify-center">
               <TabsList className="h-auto max-w-full flex-nowrap overflow-x-auto rounded-full border border-slate-700 bg-slate-800/60 p-0.5 text-slate-400">
                 {categories.map((category) => (
                   <TabsTrigger
@@ -39,7 +33,7 @@ const ProjectsSection = () => {
                   </TabsTrigger>
                 ))}
               </TabsList>
-            </div>
+            </BlurIn>
 
             {categories.map((category) => {
               const filteredProjects = projects.filter((project) =>
@@ -50,17 +44,14 @@ const ProjectsSection = () => {
                 <TabsContent key={category} value={category} className="mt-0">
                   <ul className="group/list">
                     {filteredProjects.length > 0 ? (
-                      filteredProjects.map((project, index) => (
-                        <motion.li
+                      filteredProjects.map((project) => (
+                        <BlurIn
+                          as="li"
                           key={project.repoUrl ?? project.liveUrl ?? project.title}
                           className="mb-12"
-                          initial={reduceMotion ? false : { opacity: 0, y: 16 }}
-                          whileInView={reduceMotion ? undefined : { opacity: 1, y: 0 }}
-                          viewport={{ once: true, amount: 0.1 }}
-                          transition={{ duration: 0.35, delay: index * 0.05 }}
                         >
                           <ProjectCard {...project} />
-                        </motion.li>
+                        </BlurIn>
                       ))
                     ) : (
                       <li className="py-12 text-center">
@@ -75,7 +66,7 @@ const ProjectsSection = () => {
             })}
           </Tabs>
 
-          <div className="mt-12">
+          <BlurIn className="mt-12">
             <a
               href="https://github.com/shamar-morrison?tab=repositories"
               target="_blank"
@@ -92,10 +83,10 @@ const ProjectsSection = () => {
                 </span>
               </span>
             </a>
-          </div>
+          </BlurIn>
         </div>
       </div>
-    </motion.section>
+    </section>
   )
 }
 

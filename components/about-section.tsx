@@ -1,3 +1,5 @@
+import { BlurIn } from "./blur-in"
+
 const AboutSection = () => {
   return (
     <section
@@ -6,11 +8,11 @@ const AboutSection = () => {
     >
       <div className="mx-auto">
         <div className="mx-auto max-w-3xl">
-          <h2 className="mb-4 text-sm font-bold uppercase tracking-widest text-slate-200 lg:hidden">
+          <BlurIn as="h2" className="mb-4 text-sm font-bold uppercase tracking-widest text-slate-200 lg:hidden">
             About
-          </h2>
+          </BlurIn>
           <div className="space-y-6 text-slate-400">
-            <p>
+            <BlurIn as="p">
               Hey, I'm Shamar. I enjoy taking an idea from the first rough sketch
               to something people can actually use. I work across web and mobile,
               and most recently led engineering at{" "}
@@ -25,9 +27,9 @@ const AboutSection = () => {
               , helping modernize the platform and working with a small team to
               keep it running smoothly. Before that, I helped build a React Native
               app at Herald Ltd. that found a big audience.
-            </p>
+            </BlurIn>
 
-            <p>
+            <BlurIn as="p">
               Alongside client and full-time work, I design and build my own
               products, including{" "}
               <a
@@ -41,18 +43,18 @@ const AboutSection = () => {
               , an app that found an audience in Brazil and reached the top of its
               category. I also run a development agency, where I help clients take
               ideas from planning through launch.
-            </p>
+            </BlurIn>
 
-            <p>
+            <BlurIn as="p">
               I usually work with React, Next.js, React Native, TypeScript, and
               Node.js. Lately, I've also been finding useful ways to bring AI tools
               like Claude, Gemini, GPT, and Vapi into products.
-            </p>
+            </BlurIn>
 
-            <p>
+            <BlurIn as="p">
               Away from work, I'm usually reading fantasy or sci-fi, playing video
               games, or doing strength training and combat sports.
-            </p>
+            </BlurIn>
           </div>
         </div>
       </div>

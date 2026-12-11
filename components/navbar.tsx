@@ -4,6 +4,7 @@ import { resumeUrl } from "@/lib/site"
 import { ArrowUpRight } from "lucide-react"
 import Link from "next/link"
 import { useEffect, useState } from "react"
+import { BlurIn, StaggerGroup } from "./blur-in"
 import SocialLinks from "./social-links"
 
 const sectionLinks = [
@@ -18,8 +19,6 @@ type SectionHref = (typeof sectionLinks)[number]["href"]
 
 const Navbar = ({ page = "home" }: { page?: "home" | "services" }) => {
   const isHome = page === "home"
-  const NameHeading = isHome ? "h1" : "p"
-  const RoleHeading = isHome ? "h2" : "p"
   const [activeSection, setActiveSection] = useState<SectionHref>("#about")
 
   useEffect(() => {
@@ -110,22 +109,22 @@ const Navbar = ({ page = "home" }: { page?: "home" | "services" }) => {
 
   return (
     <>
-      <header className="hidden lg:sticky lg:top-0 lg:flex lg:h-screen lg:w-[48%] lg:self-start lg:flex-col lg:py-24 lg:[@media(max-height:740px)]:py-12 lg:[@media(max-height:560px)]:static lg:[@media(max-height:560px)]:h-auto">
+      <StaggerGroup as="header" animate={isHome} className="hidden lg:sticky lg:top-0 lg:flex lg:h-screen lg:w-[48%] lg:self-start lg:flex-col lg:py-24 lg:[@media(max-height:740px)]:py-12 lg:[@media(max-height:560px)]:static lg:[@media(max-height:560px)]:h-auto">
         <div>
-          <NameHeading className="text-4xl font-bold tracking-tight text-slate-200 sm:text-5xl">
+          <BlurIn as={isHome ? "h1" : "p"} className="text-4xl font-bold tracking-tight text-slate-200 sm:text-5xl">
             <a href="/">Shamar Morrison</a>
-          </NameHeading>
-          <RoleHeading className="mt-3 text-lg font-medium tracking-tight text-slate-200 sm:text-xl">
+          </BlurIn>
+          <BlurIn as={isHome ? "h2" : "p"} className="mt-3 text-lg font-medium tracking-tight text-slate-200 sm:text-xl">
             Web &amp; Mobile Engineer
-          </RoleHeading>
-          <p className="mt-4 max-w-xs leading-normal text-slate-400">
+          </BlurIn>
+          <BlurIn as="p" className="mt-4 max-w-xs leading-normal text-slate-400">
             I build modern, responsive, and user-friendly applications for web and mobile.
-          </p>
+          </BlurIn>
 
           <nav className="mt-16 w-max [@media(max-height:740px)]:mt-8" aria-label="Main navigation">
             <ul>
-              {navLinks.map((link) => <li key={link.href}>{desktopSectionLink(link)}</li>)}
-              <li>
+              {navLinks.map((link) => <BlurIn as="li" key={link.href}>{desktopSectionLink(link)}</BlurIn>)}
+              <BlurIn as="li">
                 <a
                   href={resumeUrl}
                   target="_blank"
@@ -141,13 +140,13 @@ const Navbar = ({ page = "home" }: { page?: "home" | "services" }) => {
                     <ArrowUpRight className="ml-1 inline-block h-4 w-4 shrink-0 translate-y-[4px] transition-transform motion-reduce:transition-none" aria-hidden="true" />
                   </span>
                 </a>
-              </li>
+              </BlurIn>
             </ul>
           </nav>
         </div>
 
         <SocialLinks className="ml-1 mt-auto flex items-center [@media(max-height:560px)]:mt-8" />
-      </header>
+      </StaggerGroup>
 
       <header className="fixed inset-x-0 top-0 z-40 border-b border-slate-700/80 bg-slate-900/90 px-3 backdrop-blur-md min-[360px]:px-4 lg:hidden">
         <div className="mx-auto flex h-16 max-w-screen-xl items-center justify-between gap-2 min-[360px]:gap-3">

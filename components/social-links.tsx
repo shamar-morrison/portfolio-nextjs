@@ -6,6 +6,7 @@ import {
   FaWhatsapp,
   FaXTwitter,
 } from "react-icons/fa6"
+import { BlurIn } from "./blur-in"
 
 const socialIcons = {
   X: FaXTwitter,
@@ -25,7 +26,7 @@ const SocialLinks = ({ className }: SocialLinksProps) => (
       const Icon = socialIcons[label]
 
       return (
-        <li key={label} className="mr-5 shrink-0 text-xs last:mr-0">
+        <BlurIn as="li" key={label} className="mr-5 shrink-0 text-xs last:mr-0">
           <a
             href={href}
             target="_blank"
@@ -36,7 +37,7 @@ const SocialLinks = ({ className }: SocialLinksProps) => (
           >
             <Icon className="h-6 w-6" aria-hidden="true" />
           </a>
-        </li>
+        </BlurIn>
       )
     })}
   </ul>

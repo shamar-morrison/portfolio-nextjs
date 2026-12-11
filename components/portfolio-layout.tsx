@@ -1,4 +1,5 @@
 import type { ReactNode } from "react"
+import { StaggerGroup } from "./blur-in"
 import CursorSpotlight from "./cursor-spotlight"
 import Navbar from "./navbar"
 
@@ -16,9 +17,9 @@ export default function PortfolioLayout({
         <div className="lg:flex lg:justify-between lg:gap-4">
           <Navbar page={page} />
 
-          <main id="content" className="lg:w-[52%] lg:py-24">
+          <StaggerGroup as="main" id="content" animate={page === "home"} className="lg:w-[52%] lg:py-24">
             {children}
-          </main>
+          </StaggerGroup>
         </div>
       </div>
     </div>
