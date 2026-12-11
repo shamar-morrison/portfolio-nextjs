@@ -11,6 +11,8 @@ export interface ProjectProps {
   liveUrl?: string
   imageUrl: string
   categories: Category[]
+  /** Accessible name for the tag list; defaults to the technologies wording. */
+  tagsLabel?: string
 }
 
 const ProjectCard = ({
@@ -20,6 +22,7 @@ const ProjectCard = ({
   repoUrl,
   liveUrl,
   imageUrl,
+  tagsLabel,
 }: ProjectProps) => {
   const projectUrl = liveUrl ?? repoUrl
 
@@ -60,7 +63,7 @@ const ProjectCard = ({
           {description}
         </p>
 
-        <ul className="mt-2 flex flex-wrap" aria-label={`Technologies used by ${title}`}>
+        <ul className="mt-2 flex flex-wrap" aria-label={tagsLabel ?? `Technologies used by ${title}`}>
           {technologies.map((technology) => (
             <li key={technology} className="mr-1.5 mt-2">
               <Badge

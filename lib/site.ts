@@ -1,5 +1,9 @@
 export const resumeUrl = "/resume.pdf"
 
+export const whatsappNumber = "18768645682"
+export const whatsappLink = (text: string) =>
+  `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(text)}`
+
 export const socialLinks = [
   {
     label: "X",
@@ -15,7 +19,7 @@ export const socialLinks = [
   },
   {
     label: "WhatsApp",
-    href: "https://wa.me/18768645682?text=Hi%20Shamar%2C%20I%20saw%20your%20portfolio%20and%20would%20like%20to%20connect",
+    href: whatsappLink("Hi Shamar, I saw your portfolio and would like to connect"),
   },
   {
     label: "Medium",
