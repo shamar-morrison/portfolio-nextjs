@@ -55,16 +55,6 @@ export const projects: ProjectProps[] = [
     categories: ["Backend APIs"],
   },
   {
-    title: "Movie Finder · Discover & Download Movies",
-    description:
-      "Movie Finder is a movie discovery app that allows users to search for movies and download them via torrents.",
-    technologies: ["Expo", "React Native", "APIs"],
-    repoUrl: "https://github.com/shamar-morrison/torrent-movie-downloader",
-    liveUrl: "https://movie-finder-landing-page.vercel.app/",
-    imageUrl: "/movie-finder.webp",
-    categories: ["Mobile Apps"],
-  },
-  {
     title: "ShowSeek · Movie & TV Show Tracker",
     description:
       "ShowSeek is a movie and TV tracker that allows users to discover, create and manage lists of movies and TV shows.",
