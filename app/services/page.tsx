@@ -93,7 +93,7 @@ const work: (ProjectProps & { tagsLabel: string })[] = [
       "A dental practice platform with an AI voice assistant that handles appointment booking and patient guidance without staff.",
     technologies: ["Web app", "AI feature"],
     tagsLabel: "Project type",
-    liveUrl: "https://dentwise-ai-dental.vercel.app",
+    liveUrl: "https://dentwise-ai-dental.shamar-webdev.workers.dev",
     imageUrl: "/dentwise.webp",
     categories: [],
   },

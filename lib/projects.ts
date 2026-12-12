@@ -13,7 +13,7 @@ export const projects: ProjectProps[] = [
       "Voice AI",
     ],
     repoUrl: "https://github.com/shamar-morrison/dentwise-ai-dental",
-    liveUrl: "https://dentwise-ai-dental.vercel.app",
+    liveUrl: "https://dentwise-ai-dental.shamar-webdev.workers.dev",
     imageUrl: "/dentwise.webp",
     categories: ["Full Stack"],
   },
