@@ -18,13 +18,13 @@ export const projects: ProjectProps[] = [
     categories: ["Full Stack"],
   },
   {
-    title: "ShowSeek · Movie & TV Show Tracker",
+    title: "Second Look · AI Receipt Reader",
     description:
-      "Companion web app to ShowSeek, a movie and TV tracker I designed and built independently for React Native. The mobile app is live on Google Play, reached the top 3 in its category organically in Brazil, and supports localization across Portuguese, Italian, and Turkish.",
-    technologies: ["Next.js", "TypeScript", "Firebase", "Rest API"],
-    repoUrl: "https://github.com/shamar-morrison/show-seek-web",
-    liveUrl: "https://show-seek-web.vercel.app",
-    imageUrl: "/showseek.png",
+      "Receipt and invoice reader that knows when it's unsure. Two Workers AI models read each document, OCR confirms values on the page, and code checks the sums, so only genuinely doubtful fields get flagged. 119/120 fields correct on a 20-document test set, running on Cloudflare's free tier.",
+    technologies: ["TypeScript", "Cloudflare Workers", "Workers AI", "OCR"],
+    repoUrl: "https://github.com/shamar-morrison/second-look",
+    liveUrl: "https://receipt-reader.shamar-webdev.workers.dev",
+    imageUrl: "/second-look.webp",
     categories: ["Full Stack"],
   },
   {
