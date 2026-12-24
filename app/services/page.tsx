@@ -88,13 +88,13 @@ const work: (ProjectProps & { tagsLabel: string })[] = [
     categories: [],
   },
   {
-    title: "DentWise · AI dental platform",
+    title: "Ask the Handbook · AI document Q&A",
     description:
-      "A dental practice platform with an AI voice assistant that handles appointment booking and patient guidance without staff.",
+      "A demo that answers staff questions from a company handbook and highlights the exact lines it used. If the handbook doesn’t cover something, it says so instead of guessing.",
     technologies: ["Web app", "AI feature"],
     tagsLabel: "Project type",
-    liveUrl: "https://dentwise-ai-dental.shamar-webdev.workers.dev",
-    imageUrl: "/dentwise.webp",
+    liveUrl: "https://handbook-ai.shamar-webdev.workers.dev",
+    imageUrl: "/ask-the-handbook.webp",
     categories: [],
   },
 ]

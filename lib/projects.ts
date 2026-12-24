@@ -2,19 +2,19 @@ import type { ProjectProps } from "@/components/project-card"
 
 export const projects: ProjectProps[] = [
   {
-    title: "DentWise · AI Dental Platform",
+    title: "Ask the Handbook · AI Document Q&A",
     description:
-      "Full-stack dental practice platform built end-to-end, including an AI voice assistant (Vapi) that handles patient scheduling and guidance without staff intervention. Backend built on Prisma + PostgreSQL with secure auth (Clerk) and automated email workflows (Resend).",
+      "Answers questions about a sample staff handbook and highlights the exact lines each answer came from. If the handbook doesn't cover something, it says so instead of guessing. 29 of 30 test questions passed, with each one asked three times, running on Cloudflare's free tier.",
     technologies: [
-      "Next.js",
+      "React",
       "TypeScript",
-      "Tailwind CSS",
-      "PostgreSQL",
-      "Voice AI",
+      "Cloudflare Workers",
+      "Workers AI",
+      "Vectorize",
     ],
-    repoUrl: "https://github.com/shamar-morrison/dentwise-ai-dental",
-    liveUrl: "https://dentwise-ai-dental.shamar-webdev.workers.dev",
-    imageUrl: "/dentwise.webp",
+    repoUrl: "https://github.com/shamar-morrison/handbook-ai",
+    liveUrl: "https://handbook-ai.shamar-webdev.workers.dev",
+    imageUrl: "/ask-the-handbook.webp",
     categories: ["Full Stack"],
   },
   {
