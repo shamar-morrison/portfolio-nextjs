@@ -224,7 +224,7 @@ export default function ServicesPage() {
               <p className="whitespace-nowrap text-right">
                 <span className="mr-1.5 text-xs font-medium uppercase tracking-wide text-slate-500">From</span>
                 <span className="font-medium text-teal-300">{price}</span>
-                {per && <span className="text-sm text-slate-400">{per}</span>}
+                <span className="text-sm text-slate-400"> USD{per}</span>
               </p>
             </BlurIn>
           ))}
