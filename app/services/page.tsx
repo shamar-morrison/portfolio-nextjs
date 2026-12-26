@@ -2,10 +2,10 @@ import { BlurIn } from "@/components/blur-in"
 import PortfolioLayout from "@/components/portfolio-layout"
 import ProjectCard, { type ProjectProps } from "@/components/project-card"
 import { Button } from "@/components/ui/button"
-import { whatsappLink } from "@/lib/site"
+import WhatsappButton from "@/components/whatsapp-button"
+import { emailAddress } from "@/lib/site"
 import { ArrowRight, ArrowUpRight, ChevronDown, Mail } from "lucide-react"
 import type { Metadata } from "next"
-import { FaWhatsapp } from "react-icons/fa6"
 
 const headline = "Websites and apps for growing businesses"
 const intro =
@@ -55,8 +55,7 @@ const emailBody = [
   "Thanks,",
   "[Your name]",
 ].join("\r\n")
-const whatsappHref = whatsappLink("Hi Shamar, I saw your services page and would like to discuss a project.")
-const emailHref = `mailto:shamar.webdev@gmail.com?subject=${encodeURIComponent(emailSubject)}&body=${encodeURIComponent(emailBody)}`
+const emailHref = `mailto:${emailAddress}?subject=${encodeURIComponent(emailSubject)}&body=${encodeURIComponent(emailBody)}`
 
 const services = [
   { title: "Business websites", description: "Fast, mobile-friendly websites that make it easy for customers to find and contact you." },
@@ -102,6 +101,7 @@ const work: (ProjectProps & { tagsLabel: string })[] = [
 const pricing = [
   { title: "Business website", description: "Mobile-friendly and usually live in 3–5 days.", price: "$600" },
   { title: "Custom web app or dashboard", description: "Booking systems, portals, admin tools and reporting.", price: "$1,200" },
+  { title: "Custom AI automation", description: "Workflow automation, document extraction, AI assistants and custom internal tools. Fixed scope after a short brief.", price: "$1,500" },
   { title: "Mobile app", description: "For iOS and Android.", price: "$1,700" },
   { title: "Maintenance and support", description: "Updates, fixes and small changes after launch.", price: "$150", per: "/month" },
 ]
@@ -149,12 +149,7 @@ function ContactButtons() {
           <ArrowUpRight aria-hidden="true" className={arrowNudge} />
         </a>
       </Button>
-      <Button asChild variant="ghost" className="h-11 rounded-full border border-slate-700 text-slate-300 hover:border-teal-300/40 hover:bg-transparent hover:text-teal-300">
-        <a href={whatsappHref} target="_blank" rel="noopener noreferrer" aria-label="WhatsApp (opens in a new tab)" className="group/link">
-          <FaWhatsapp aria-hidden="true" />
-          WhatsApp
-        </a>
-      </Button>
+      <WhatsappButton text="Hi Shamar, I saw your services page and would like to discuss a project." />
     </div>
   )
 }

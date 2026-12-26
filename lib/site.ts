@@ -1,8 +1,10 @@
 export const resumeUrl = "/resume.pdf"
 
-export const whatsappNumber = "18768645682"
-export const whatsappLink = (text: string) =>
-  `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(text)}`
+export const emailAddress = "shamar.webdev@gmail.com"
+
+// The number comes from /api/whatsapp, which only returns it to visitors in Jamaica.
+export const whatsappLink = (number: string, text: string) =>
+  `https://wa.me/${number}?text=${encodeURIComponent(text)}`
 
 export const socialLinks = [
   {
@@ -18,11 +20,11 @@ export const socialLinks = [
     href: "https://github.com/shamar-morrison",
   },
   {
-    label: "WhatsApp",
-    href: whatsappLink("Hi Shamar, I saw your portfolio and would like to connect"),
-  },
-  {
     label: "Medium",
     href: "https://medium.com/@shamar.morrison2000",
+  },
+  {
+    label: "Email",
+    href: `mailto:${emailAddress}`,
   },
 ] as const
