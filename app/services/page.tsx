@@ -132,7 +132,7 @@ const faqs = [
   },
 ]
 
-const section = "pb-16 lg:pb-24"
+const section = "scroll-mt-20 pb-16 lg:scroll-mt-24 lg:pb-24"
 const sectionHeading = "mb-6 text-sm font-bold uppercase tracking-widest text-slate-200"
 const dividedList = "divide-y divide-slate-700/60 border-y border-slate-700/60"
 
@@ -157,8 +157,8 @@ function ContactButtons() {
 export default function ServicesPage() {
   return (
     <PortfolioLayout page="services">
-      <section aria-labelledby="services-title" className={`${section} pt-24 lg:pt-0`}>
-        <BlurIn as="h1" id="services-title" className="text-balance text-2xl font-semibold tracking-tight text-slate-200">
+      <section id="overview" aria-labelledby="overview-heading" className={`${section} pt-24 lg:pt-0`}>
+        <BlurIn as="h1" id="overview-heading" className="text-balance text-2xl font-semibold tracking-tight text-slate-200">
           {headline}
         </BlurIn>
         <BlurIn as="p" className="mt-4 max-w-lg leading-normal text-slate-400">
@@ -169,8 +169,8 @@ export default function ServicesPage() {
         </BlurIn>
       </section>
 
-      <section aria-labelledby="service-offerings" className={section}>
-        <BlurIn as="h2" id="service-offerings" className={sectionHeading}>Services</BlurIn>
+      <section id="services" aria-labelledby="services-heading" className={section}>
+        <BlurIn as="h2" id="services-heading" className={sectionHeading}>Services</BlurIn>
         <ul className="group/list">
           {services.map(({ title, description }) => (
             <BlurIn as="li" key={title} className="mb-10 last:mb-0">
@@ -189,8 +189,8 @@ export default function ServicesPage() {
         </ul>
       </section>
 
-      <section aria-labelledby="selected-work" className={section}>
-        <BlurIn as="h2" id="selected-work" className={sectionHeading}>Selected work</BlurIn>
+      <section id="selected-work" aria-labelledby="selected-work-heading" className={section}>
+        <BlurIn as="h2" id="selected-work-heading" className={sectionHeading}>Selected work</BlurIn>
         <ul className="group/list">
           {work.map((project) => (
             <BlurIn as="li" key={project.title} className="mb-12">
@@ -209,8 +209,8 @@ export default function ServicesPage() {
         </BlurIn>
       </section>
 
-      <section aria-labelledby="pricing" className={section}>
-        <BlurIn as="h2" id="pricing" className={sectionHeading}>Pricing</BlurIn>
+      <section id="pricing" aria-labelledby="pricing-heading" className={section}>
+        <BlurIn as="h2" id="pricing-heading" className={sectionHeading}>Pricing</BlurIn>
         <BlurIn as="p" className="mb-6 max-w-lg text-sm leading-normal text-slate-400">
           Starting prices in US dollars. After a free call, you get a fixed quote for your project.
         </BlurIn>
@@ -231,8 +231,8 @@ export default function ServicesPage() {
         </ul>
       </section>
 
-      <section aria-labelledby="how-it-works" className={section}>
-        <BlurIn as="h2" id="how-it-works" className={sectionHeading}>How it works</BlurIn>
+      <section id="how-it-works" aria-labelledby="how-it-works-heading" className={section}>
+        <BlurIn as="h2" id="how-it-works-heading" className={sectionHeading}>How it works</BlurIn>
         <ol className={dividedList}>
           {steps.map(({ title, description }, index) => (
             <BlurIn as="li" key={title} className="grid grid-cols-[2rem_minmax(0,1fr)] gap-3 py-4">
@@ -248,8 +248,8 @@ export default function ServicesPage() {
         </ol>
       </section>
 
-      <section aria-labelledby="faq" className={section}>
-        <BlurIn as="h2" id="faq" className={sectionHeading}>FAQ</BlurIn>
+      <section id="faq" aria-labelledby="faq-heading" className={section}>
+        <BlurIn as="h2" id="faq-heading" className={sectionHeading}>FAQ</BlurIn>
         <div className={dividedList}>
           {faqs.map(({ question, answer }) => (
             <BlurIn key={question}>
@@ -265,8 +265,8 @@ export default function ServicesPage() {
         </div>
       </section>
 
-      <section aria-labelledby="project-in-mind" className="pb-16 lg:pb-0">
-        <BlurIn as="h2" id="project-in-mind" className="text-lg font-semibold tracking-tight text-slate-200">
+      <section id="contact" aria-labelledby="contact-heading" className="scroll-mt-20 pb-16 lg:scroll-mt-24 lg:pb-0">
+        <BlurIn as="h2" id="contact-heading" className="text-lg font-semibold tracking-tight text-slate-200">
           Have a project in mind?
         </BlurIn>
         <BlurIn as="p" className="mt-2 text-slate-400">Tell me what you need and I will reply with next steps.</BlurIn>

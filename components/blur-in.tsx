@@ -12,6 +12,7 @@ import {
   type ReactNode,
   type RefObject,
 } from "react"
+import { getHashTarget } from "./hash-scroll"
 
 /*
  * Page-load entrance, modelled on brittanychiang.com: each item fades in from a
@@ -96,7 +97,11 @@ export function BlurIn({ as = "div", children, ...rest }: BaseProps & { as?: Ite
     const el = ref.current
     if (!el || !enabled) return
 
-    if (reduceMotion || !isRendered(el)) {
+    const skipInitialEntrance = Boolean(
+      group?.loading.current && getHashTarget(window.location.hash),
+    )
+
+    if (reduceMotion || skipInitialEntrance || !isRendered(el)) {
       controls.set(shown)
       return
     }

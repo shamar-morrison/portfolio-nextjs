@@ -61,14 +61,33 @@ const Navbar = ({ page = "home" }: { page?: "home" | "services" }) => {
       setActiveSection(currentSection)
     }
 
-    handleScroll()
+    const isSectionHref = (value: string): value is SectionHref =>
+      sectionLinks.some(({ href }) => href === value)
+
+    const syncFromHash = () => {
+      if (isSectionHref(window.location.hash)) {
+        setActiveSection(window.location.hash)
+        return
+      }
+      handleScroll()
+    }
+
+    syncFromHash()
+    const raf = window.requestAnimationFrame(() => {
+      if (!isSectionHref(window.location.hash)) {
+        handleScroll()
+      }
+    })
 
     window.addEventListener("scroll", handleScroll, { passive: true })
     window.addEventListener("resize", handleScroll, { passive: true })
+    window.addEventListener("hashchange", syncFromHash)
 
     return () => {
+      window.cancelAnimationFrame(raf)
       window.removeEventListener("scroll", handleScroll)
       window.removeEventListener("resize", handleScroll)
+      window.removeEventListener("hashchange", syncFromHash)
     }
   }, [isHome])
 

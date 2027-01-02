@@ -4,7 +4,7 @@ const AboutSection = () => {
   return (
     <section
       id="about"
-      className="relative z-10 scroll-mt-20 pb-16 pt-10 lg:scroll-mt-24 lg:pb-36 lg:pt-0"
+      className="relative z-10 scroll-mt-10 pb-16 pt-10 lg:scroll-mt-24 lg:pb-36 lg:pt-0"
     >
       <div className="mx-auto">
         <div className="mx-auto max-w-3xl">
